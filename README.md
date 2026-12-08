@@ -1,66 +1,118 @@
-<p align="center" ><img  src = "https://github.com/7oSkaaa/7oSkaaa/blob/main/Images/about_me.gif?raw=true" width = 100px></p>
-<h1 align="center">👨‍💻 Kavidu Isura</h1>
-<h3 align="center">Machine Learning Enthusiast | AI Undergraduate | Developer</h3>
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=KaviduIsura&label=Profile%20views&color=0e75b6&style=flat" alt="scar1109" /> </p>
+# Kavidu Isura
 
-<table align="center">
-<tr border="none">
-<td width="50%" align="left">
-  
-- 🌱 Learning **Machine Learning**, **AI Systems**, and CS.  
-- 🎓 Pursuing **BSc (Hons) in Computer Science with AI**.  
-- 👨‍💻 Projects: **www.kaviduisura.me**   
-- 💬 Ask me about **ML, AI, Python, Data Science**.  
-- 📫 Email: **s.m.kavidu.isura@gmail.com**  
-- ⚡ Fun fact: **I love building real-world solutions**.
+### Computer Science Graduate | Software Engineering | Artificial Intelligence
 
-</td>
-<td width="50%" align="center">
-
-  <img align="center" alt="Coding" width="450" src="https://repository-images.githubusercontent.com/588181932/e36ec678-7984-4cdd-8e4c-a3932772ff8e">
-
-  
-  </td>
-</tr>
-</table>
+\<p align="center">
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=KaviduIsura&label=PROFILE%20VIEWS&color=2563eb&style=flat-square](https://komarev.com/ghpvc/?username=KaviduIsura\&label=PROFILE%20VIEWS\&color=2563eb\&style=flat-square)" alt="Profile Views" />
+\</p>
 
 ---
 
-<h3 align="center">My Statistics:</h3>
-<p align="center">
-<table align="center">
-<tr border="none">
-<td width="50%" align="center"> 
- <img  align="center"  src="https://github-readme-stats.vercel.app/api?username=KaviduIsura&theme=dark&show_icons=true&count_private=true" />
-  <br></br>
-<img src="https://nirzak-streak-stats.vercel.app/?user=KaviduIsura&theme=dark" />
-</td>
-<td width="50%" align="center">
-  <img  align="center"  src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=KaviduIsura&theme=dark&hide_border=false&no-bg=true&no-frame=true&langs_count=10"/>  
-  </td>
-</tr>
-</table>
+## About Me
+
+I'm a Computer Science graduate from **Coventry University**, holding a **BSc (Hons) in Computer Science with Artificial Intelligence**.
+
+I am passionate about developing innovative technology solutions that address real-world challenges. My interests span software engineering, artificial intelligence, machine learning, intelligent automation, and emerging technologies.
+
+I enjoy working across the software development lifecycle, combining technical problem-solving with analytical thinking, business understanding, and a product-oriented mindset.
+
+- 🎓 **Education:** BSc (Hons) Computer Science with Artificial Intelligence — Coventry University
+- 🌐 **Portfolio:** [kaviduisura.me](https://kaviduisura.me)
+- 📧 **Email:** [s.m.kavidu.isura@gmail.com](mailto\:s.m.kavidu.isura@gmail.com)
+- 🧠 **Currently Exploring:** Generative AI, LLMs, RAG, AI Agents and Agentic Workflows
+- 🚀 **Interests:** Building intelligent applications, scalable software, and technology-driven solutions
 
 ---
 
-<h3 align="center">Connect with me:</h3>
-<p align="center">
-<a href="www.linkedin.com/in/kaviduisura" target="blank"><img align="center" src="https://github.com/tandpfun/skill-icons/blob/main/icons/LinkedIn.svg" alt="KaviduIsura" height="50" width="50" /></a>
-<a href="https://stackoverflow.com/users/22579822/kavidu-isura" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="Kavidu Isura" height="50" width="50" /></a>
-</p>
+## Areas of Focus
 
-<h3 align="center">Languages and Tools:</h3>
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,js,react,nodejs,express" height="45"/>
-  <img src="https://skillicons.dev/icons?i=html,css,mongodb,mysql,opencv,tensorflow,sklearn" height="45"/>
-  <img src="https://skillicons.dev/icons?i=vite,git,github,docker,arduino" height="45"/>
-</p>
-<p align="center">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" height="30"/>
-  <br/>
-  React Native
-</p>
+| Area                    | Focus                                                                                          |
+| ----------------------- | ---------------------------------------------------------------------------------------------- |
+| Software Development    | Full-stack applications, frontend and backend engineering, REST APIs and software architecture |
+| Artificial Intelligence | Machine learning, deep learning, predictive analytics and generative AI                        |
+| Intelligent Automation  | LLM applications, RAG systems, AI agents and multi-agent workflows                             |
+| Business & Product      | Requirements analysis, business process improvement, product planning and project coordination |
+| IT & Infrastructure     | Technical troubleshooting, system administration, deployment and DevOps practices              |
 
+---
 
-<h3 align="center">Support:</h3>
-<p align="center"><a href="https://www.buymeacoffee.com/"> <img align="center" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="scar2001" /></a></p>
+## Technologies & Tools
+
+**Programming Languages**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=python,java,php,js,ts](https://skillicons.dev/icons?i=python,java,php,js,ts)" alt="Programming Languages" />
+\</p>
+
+**Frontend & Backend Development**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,bootstrap,react,redux,vite,nodejs,express,spring](https://skillicons.dev/icons?i=html,css,bootstrap,react,redux,vite,nodejs,express,spring)" alt="Web Development Technologies" />
+\</p>
+
+**AI, Machine Learning & Data Science**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv,sklearn](https://skillicons.dev/icons?i=tensorflow,opencv,sklearn)" alt="AI and Machine Learning Technologies" />
+\</p>
+
+**Databases**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mongodb,mysql](https://skillicons.dev/icons?i=mongodb,mysql)" alt="Database Technologies" />
+\</p>
+
+**Development Tools & Infrastructure**
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,arduino](https://skillicons.dev/icons?i=git,github,docker,linux,vscode,postman,arduino)" alt="Development Tools" />
+\</p>
+
+**Additional Technologies:** React Native, Pandas, NumPy, REST APIs and SQL.
+
+---
+
+## Selected Projects
+
+I enjoy building practical solutions across different areas of technology, including:
+
+- **Machine Learning & Predictive Analytics** – Data-driven applications, predictive modelling and recommendation systems.
+- **AI-Powered Applications** – Intelligent chatbots, LLM integrations, retrieval-augmented generation and automation.
+- **Full-Stack Applications** – Responsive web applications, RESTful APIs and database-driven platforms.
+- **IoT & Smart Systems** – Connected devices, sensor integration and intelligent monitoring solutions.
+
+Explore my work:
+
+\<p>
+&#x20; \<a href="[https://github.com/KaviduIsura?tab=repositories](https://github.com/KaviduIsura?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/Explore%20Repositories-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="Explore GitHub Repositories" />
+&#x20; \</a>
+&#x20; \<a href="[https://kaviduisura.me](https://kaviduisura.me)">
+&#x20;   \<img src="[https://img.shields.io/badge/Visit%20Portfolio-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Visit%20Portfolio-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Visit Portfolio" />
+&#x20; \</a>
+\</p>
+
+---
+
+## GitHub Statistics
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=KaviduIsura&show_icons=true&theme=transparent&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=KaviduIsura\&show_icons=true\&theme=transparent\&hide_border=true\&rank_icon=github)" alt="GitHub Statistics" />
+&#x20; \<img width="49%" src="[https://nirzak-streak-stats.vercel.app/?user=KaviduIsura&theme=transparent&hide_border=true](https://nirzak-streak-stats.vercel.app/?user=KaviduIsura\&theme=transparent\&hide_border=true)" alt="GitHub Contribution Streak" />
+\</p>
+
+\<p align="center">
+&#x20; \<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=KaviduIsura&layout=compact&theme=transparent&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=KaviduIsura\&layout=compact\&theme=transparent\&hide_border=true\&langs_count=8)" alt="Most Used Programming Languages" />
+\</p>
+
+---
+
+## Connect With Me
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/kaviduisura/](https://www.linkedin.com/in/kaviduisura/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn" />   \</a>   \<a href="[https://github.com/KaviduIsura](https://github.com/KaviduIsura)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub" />   \</a>   \<a href="[https://stackoverflow.com/users/22579822/kavidu-isura](https://stackoverflow.com/users/22579822/kavidu-isura)">     \<img src="[https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white](https://img.shields.io/badge/Stack%20Overflow-Profile-F58025?style=for-the-badge\&logo=stackoverflow\&logoColor=white)" alt="Stack Overflow" />   \</a>   \<a href="[https://kaviduisura.me](https://kaviduisura.me)">     \<img src="[https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Website-2563EB?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio" />   \</a>   \<a href="mailto\:s.m.kavidu.isura\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<i>Building meaningful solutions through technology, innovation, and continuous learning.\</i>
+\</p>
